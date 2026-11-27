@@ -1,7 +1,7 @@
 # Hinweise für Claude
 
 Dieses Repo enthält die Transkripte der Reihe *Tirmidhi's Shama'il Muhammadiyya Explained* von
-Shaykh Irshaad Sedick (Stand: 19 von 38 VortrÃ¤gen (15.5 h Audio), der Rest folgt). Die Vorträge sind englisch; der Nutzer fragt meist auf Deutsch.
+Shaykh Irshaad Sedick (Stand: 19 von 38 Vorträgen (15.5 h Audio), der Rest folgt). Die Vorträge sind englisch; der Nutzer fragt meist auf Deutsch.
 Ein Schwester-Repo `shamail-hassan-al-hindi` enthält eine arabische Erklärung desselben Buches.
 
 ## Wo was steht

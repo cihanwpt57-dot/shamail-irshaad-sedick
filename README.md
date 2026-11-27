@@ -5,7 +5,7 @@ Automatische Transkripte der YouTube-Playlist
 von Shaykh Irshaad Sedick: Erläuterung der *al-Shamā'il al-Muḥammadiyya* von Imam al-Tirmidhi
 (Gestalt, Kleidung, Essen, Charakter und Gottesdienst des Propheten ﷺ).
 
-- **Stand: 19 von 38 VortrÃ¤gen (15.5 h Audio), der Rest folgt**
+- **Stand: 19 von 38 Vorträgen (15.5 h Audio), der Rest folgt**
 - Transkribiert mit faster-whisper **large-v3** (Englisch), November 2026
 - Nur für den privaten Gebrauch. Die Rechte an den Vorträgen liegen beim Sprecher bzw. Kanal.
 
