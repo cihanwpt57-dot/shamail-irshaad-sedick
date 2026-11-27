@@ -1,0 +1,9 @@
+{
+ "src": "C:\\Users\\cihan\\whisper\\shamail\\transkripte",
+ "out": "C:\\Users\\cihan\\whisper\\shamail\\repo",
+ "reihe": "Tirmidhi's Shama'il Muhammadiyya Explained",
+ "sprecher": "Shaykh Irshaad Sedick",
+ "sprache": "en",
+ "titel_weg": "\\s*[-–]?\\s*(Introduction to Prophetic Character\\W+)?Tirmidhi.s Shama.il Muhammadiyya( Explained)?.*$",
+ "gruppe": 10
+}

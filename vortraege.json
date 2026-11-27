@@ -1,0 +1,173 @@
+[
+ {
+  "playlist_nr": 1,
+  "titel": "Introduction",
+  "video_id": "EmQg0xK4HaE",
+  "dauer_s": 2717,
+  "datei": "vortraege/001-introduction.md",
+  "rohdaten": "rohdaten/001-introduction.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 2,
+  "titel": "Chapter One",
+  "video_id": "5BsH71rvk28",
+  "dauer_s": 3163,
+  "datei": "vortraege/002-chapter-one.md",
+  "rohdaten": "rohdaten/002-chapter-one.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 3,
+  "titel": "Chapter One 7-17",
+  "video_id": "meDBKmrg65s",
+  "dauer_s": 3478,
+  "datei": "vortraege/003-chapter-one-7-17.md",
+  "rohdaten": "rohdaten/003-chapter-one-7-17.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 4,
+  "titel": "Chapter Two： The Seal of Prophethood of Rasulullah (saws)",
+  "video_id": "SLqc6g6kmu8",
+  "dauer_s": 2661,
+  "datei": "vortraege/004-chapter-two-the-seal-of-prophethood-of-rasulullah-saws.md",
+  "rohdaten": "rohdaten/004-chapter-two-the-seal-of-prophethood-of-rasulullah-saws.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 5,
+  "titel": "Chapter Four - Hair Combing",
+  "video_id": "rh9DYI5DReA",
+  "dauer_s": 3048,
+  "datei": "vortraege/005-chapter-four-hair-combing.md",
+  "rohdaten": "rohdaten/005-chapter-four-hair-combing.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 6,
+  "titel": "Chapter Five to Seven",
+  "video_id": "zyuT8_enWfA",
+  "dauer_s": 3161,
+  "datei": "vortraege/006-chapter-five-to-seven.md",
+  "rohdaten": "rohdaten/006-chapter-five-to-seven.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 7,
+  "titel": "Chapter Seven to Eight",
+  "video_id": "mddgJ8bTwdI",
+  "dauer_s": 3138,
+  "datei": "vortraege/007-chapter-seven-to-eight.md",
+  "rohdaten": "rohdaten/007-chapter-seven-to-eight.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 8,
+  "titel": "Chapter Eight",
+  "video_id": "R_FUHQ0pQyA",
+  "dauer_s": 1906,
+  "datei": "vortraege/008-chapter-eight.md",
+  "rohdaten": "rohdaten/008-chapter-eight.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 9,
+  "titel": "The Sandals",
+  "video_id": "TGB0ERx-CiM",
+  "dauer_s": 3603,
+  "datei": "vortraege/009-the-sandals.md",
+  "rohdaten": "rohdaten/009-the-sandals.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 10,
+  "titel": "His Ring",
+  "video_id": "fVhIpAW2-ag",
+  "dauer_s": 3522,
+  "datei": "vortraege/010-his-ring.md",
+  "rohdaten": "rohdaten/010-his-ring.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 11,
+  "titel": "His Swords",
+  "video_id": "negqsmgRK9Y",
+  "dauer_s": 3131,
+  "datei": "vortraege/011-his-swords.md",
+  "rohdaten": "rohdaten/011-his-swords.json",
+  "sammeldatei": "lesen/011-019.md"
+ },
+ {
+  "playlist_nr": 12,
+  "titel": "His Armour",
+  "video_id": "lboS09FC5vc",
+  "dauer_s": 2548,
+  "datei": "vortraege/012-his-armour.md",
+  "rohdaten": "rohdaten/012-his-armour.json",
+  "sammeldatei": "lesen/011-019.md"
+ },
+ {
+  "playlist_nr": 13,
+  "titel": "His Izar",
+  "video_id": "_VQw7t8weIY",
+  "dauer_s": 2668,
+  "datei": "vortraege/013-his-izar.md",
+  "rohdaten": "rohdaten/013-his-izar.json",
+  "sammeldatei": "lesen/011-019.md"
+ },
+ {
+  "playlist_nr": 14,
+  "titel": "Reclining",
+  "video_id": "Ow7nhZ4BMBs",
+  "dauer_s": 2826,
+  "datei": "vortraege/014-reclining.md",
+  "rohdaten": "rohdaten/014-reclining.json",
+  "sammeldatei": "lesen/011-019.md"
+ },
+ {
+  "playlist_nr": 15,
+  "titel": "Daily Bread",
+  "video_id": "Wc_7iPPK5FM",
+  "dauer_s": 2413,
+  "datei": "vortraege/015-daily-bread.md",
+  "rohdaten": "rohdaten/015-daily-bread.json",
+  "sammeldatei": "lesen/011-019.md"
+ },
+ {
+  "playlist_nr": 16,
+  "titel": "Bread & Gravy",
+  "video_id": "NaVukq6Slh8",
+  "dauer_s": 2523,
+  "datei": "vortraege/016-bread-gravy.md",
+  "rohdaten": "rohdaten/016-bread-gravy.json",
+  "sammeldatei": "lesen/011-019.md"
+ },
+ {
+  "playlist_nr": 17,
+  "titel": "Bread & Gravy",
+  "video_id": "NOsV-om6CTI",
+  "dauer_s": 3078,
+  "datei": "vortraege/017-bread-gravy.md",
+  "rohdaten": "rohdaten/017-bread-gravy.json",
+  "sammeldatei": "lesen/011-019.md"
+ },
+ {
+  "playlist_nr": 18,
+  "titel": "Food Habits",
+  "video_id": "xbNmKD1G85k",
+  "dauer_s": 2698,
+  "datei": "vortraege/018-food-habits.md",
+  "rohdaten": "rohdaten/018-food-habits.json",
+  "sammeldatei": "lesen/011-019.md"
+ },
+ {
+  "playlist_nr": 19,
+  "titel": "Food Prayers",
+  "video_id": "B7WMn7bSJGI",
+  "dauer_s": 3363,
+  "datei": "vortraege/019-food-prayers.md",
+  "rohdaten": "rohdaten/019-food-prayers.json",
+  "sammeldatei": "lesen/011-019.md"
+ }
+]
