@@ -96,7 +96,7 @@
   "dauer_s": 3131,
   "datei": "vortraege/011-his-swords.md",
   "rohdaten": "rohdaten/011-his-swords.json",
-  "sammeldatei": "lesen/011-019.md"
+  "sammeldatei": "lesen/011-020.md"
  },
  {
   "playlist_nr": 12,
@@ -105,7 +105,7 @@
   "dauer_s": 2548,
   "datei": "vortraege/012-his-armour.md",
   "rohdaten": "rohdaten/012-his-armour.json",
-  "sammeldatei": "lesen/011-019.md"
+  "sammeldatei": "lesen/011-020.md"
  },
  {
   "playlist_nr": 13,
@@ -114,7 +114,7 @@
   "dauer_s": 2668,
   "datei": "vortraege/013-his-izar.md",
   "rohdaten": "rohdaten/013-his-izar.json",
-  "sammeldatei": "lesen/011-019.md"
+  "sammeldatei": "lesen/011-020.md"
  },
  {
   "playlist_nr": 14,
@@ -123,7 +123,7 @@
   "dauer_s": 2826,
   "datei": "vortraege/014-reclining.md",
   "rohdaten": "rohdaten/014-reclining.json",
-  "sammeldatei": "lesen/011-019.md"
+  "sammeldatei": "lesen/011-020.md"
  },
  {
   "playlist_nr": 15,
@@ -132,7 +132,7 @@
   "dauer_s": 2413,
   "datei": "vortraege/015-daily-bread.md",
   "rohdaten": "rohdaten/015-daily-bread.json",
-  "sammeldatei": "lesen/011-019.md"
+  "sammeldatei": "lesen/011-020.md"
  },
  {
   "playlist_nr": 16,
@@ -141,7 +141,7 @@
   "dauer_s": 2523,
   "datei": "vortraege/016-bread-gravy.md",
   "rohdaten": "rohdaten/016-bread-gravy.json",
-  "sammeldatei": "lesen/011-019.md"
+  "sammeldatei": "lesen/011-020.md"
  },
  {
   "playlist_nr": 17,
@@ -150,7 +150,7 @@
   "dauer_s": 3078,
   "datei": "vortraege/017-bread-gravy.md",
   "rohdaten": "rohdaten/017-bread-gravy.json",
-  "sammeldatei": "lesen/011-019.md"
+  "sammeldatei": "lesen/011-020.md"
  },
  {
   "playlist_nr": 18,
@@ -159,7 +159,7 @@
   "dauer_s": 2698,
   "datei": "vortraege/018-food-habits.md",
   "rohdaten": "rohdaten/018-food-habits.json",
-  "sammeldatei": "lesen/011-019.md"
+  "sammeldatei": "lesen/011-020.md"
  },
  {
   "playlist_nr": 19,
@@ -168,6 +168,177 @@
   "dauer_s": 3363,
   "datei": "vortraege/019-food-prayers.md",
   "rohdaten": "rohdaten/019-food-prayers.json",
-  "sammeldatei": "lesen/011-019.md"
+  "sammeldatei": "lesen/011-020.md"
+ },
+ {
+  "playlist_nr": 20,
+  "titel": "Fruits",
+  "video_id": "3zylxkYTa5w",
+  "dauer_s": 3273,
+  "datei": "vortraege/020-fruits.md",
+  "rohdaten": "rohdaten/020-fruits.json",
+  "sammeldatei": "lesen/011-020.md"
+ },
+ {
+  "playlist_nr": 21,
+  "titel": "The Prophet's Fragrance",
+  "video_id": "MPQpelyZ8y8",
+  "dauer_s": 3873,
+  "datei": "vortraege/021-the-prophet-s-fragrance.md",
+  "rohdaten": "rohdaten/021-the-prophet-s-fragrance.json",
+  "sammeldatei": "lesen/021-030.md"
+ },
+ {
+  "playlist_nr": 22,
+  "titel": "His Speech ﷺ",
+  "video_id": "laT-NL8SIGU",
+  "dauer_s": 3353,
+  "datei": "vortraege/022-his-speech.md",
+  "rohdaten": "rohdaten/022-his-speech.json",
+  "sammeldatei": "lesen/021-030.md"
+ },
+ {
+  "playlist_nr": 23,
+  "titel": "His Humourﷺ",
+  "video_id": "6axXfuS2X0U",
+  "dauer_s": 2736,
+  "datei": "vortraege/023-his-humour.md",
+  "rohdaten": "rohdaten/023-his-humour.json",
+  "sammeldatei": "lesen/021-030.md"
+ },
+ {
+  "playlist_nr": 24,
+  "titel": "His Poetry ﷺ",
+  "video_id": "s1r-XZW0g9o",
+  "dauer_s": 3383,
+  "datei": "vortraege/024-his-poetry.md",
+  "rohdaten": "rohdaten/024-his-poetry.json",
+  "sammeldatei": "lesen/021-030.md"
+ },
+ {
+  "playlist_nr": 25,
+  "titel": "His Sleeping ﷺ",
+  "video_id": "dNEo75wANqQ",
+  "dauer_s": 3246,
+  "datei": "vortraege/025-his-sleeping.md",
+  "rohdaten": "rohdaten/025-his-sleeping.json",
+  "sammeldatei": "lesen/021-030.md"
+ },
+ {
+  "playlist_nr": 26,
+  "titel": "His Worship ﷺ",
+  "video_id": "ovhlr8wpji4",
+  "dauer_s": 3618,
+  "datei": "vortraege/026-his-worship.md",
+  "rohdaten": "rohdaten/026-his-worship.json",
+  "sammeldatei": "lesen/021-030.md"
+ },
+ {
+  "playlist_nr": 27,
+  "titel": "Duha Prayer",
+  "video_id": "FDw-b9YmndE",
+  "dauer_s": 2253,
+  "datei": "vortraege/027-duha-prayer.md",
+  "rohdaten": "rohdaten/027-duha-prayer.json",
+  "sammeldatei": "lesen/021-030.md"
+ },
+ {
+  "playlist_nr": 28,
+  "titel": "Prayers at Home",
+  "video_id": "BpU_Tz2_QYU",
+  "dauer_s": 3568,
+  "datei": "vortraege/028-prayers-at-home.md",
+  "rohdaten": "rohdaten/028-prayers-at-home.json",
+  "sammeldatei": "lesen/021-030.md"
+ },
+ {
+  "playlist_nr": 29,
+  "titel": "His Fasting ﷺ",
+  "video_id": "M4tcjr46fd4",
+  "dauer_s": 2458,
+  "datei": "vortraege/029-his-fasting.md",
+  "rohdaten": "rohdaten/029-his-fasting.json",
+  "sammeldatei": "lesen/021-030.md"
+ },
+ {
+  "playlist_nr": 30,
+  "titel": "His Recital ﷺ",
+  "video_id": "FWlmmRFLPIU",
+  "dauer_s": 3123,
+  "datei": "vortraege/030-his-recital.md",
+  "rohdaten": "rohdaten/030-his-recital.json",
+  "sammeldatei": "lesen/021-030.md"
+ },
+ {
+  "playlist_nr": 31,
+  "titel": "His Humility",
+  "video_id": "VYFX-CE9GLo",
+  "dauer_s": 3438,
+  "datei": "vortraege/031-his-humility.md",
+  "rohdaten": "rohdaten/031-his-humility.json",
+  "sammeldatei": "lesen/031-038.md"
+ },
+ {
+  "playlist_nr": 32,
+  "titel": "His Character ﷺ",
+  "video_id": "AojEXTXuMWk",
+  "dauer_s": 2148,
+  "datei": "vortraege/032-his-character.md",
+  "rohdaten": "rohdaten/032-his-character.json",
+  "sammeldatei": "lesen/031-038.md"
+ },
+ {
+  "playlist_nr": 33,
+  "titel": "His Character ﷺ",
+  "video_id": "z9me-6XunL0",
+  "dauer_s": 3483,
+  "datei": "vortraege/033-his-character.md",
+  "rohdaten": "rohdaten/033-his-character.json",
+  "sammeldatei": "lesen/031-038.md"
+ },
+ {
+  "playlist_nr": 34,
+  "titel": "His Modesty  ﷺ",
+  "video_id": "xkkFyCTykjo",
+  "dauer_s": 3243,
+  "datei": "vortraege/034-his-modesty.md",
+  "rohdaten": "rohdaten/034-his-modesty.json",
+  "sammeldatei": "lesen/031-038.md"
+ },
+ {
+  "playlist_nr": 35,
+  "titel": "His Daily Living ﷺ",
+  "video_id": "ooy5mwq03hI",
+  "dauer_s": 3638,
+  "datei": "vortraege/035-his-daily-living.md",
+  "rohdaten": "rohdaten/035-his-daily-living.json",
+  "sammeldatei": "lesen/031-038.md"
+ },
+ {
+  "playlist_nr": 36,
+  "titel": "His Age ﷺ",
+  "video_id": "xb87z-p6ddI",
+  "dauer_s": 1501,
+  "datei": "vortraege/036-his-age.md",
+  "rohdaten": "rohdaten/036-his-age.json",
+  "sammeldatei": "lesen/031-038.md"
+ },
+ {
+  "playlist_nr": 37,
+  "titel": "His Passing ﷺ",
+  "video_id": "7utOp2BTGOI",
+  "dauer_s": 3238,
+  "datei": "vortraege/037-his-passing.md",
+  "rohdaten": "rohdaten/037-his-passing.json",
+  "sammeldatei": "lesen/031-038.md"
+ },
+ {
+  "playlist_nr": 38,
+  "titel": "Dreaming of Him",
+  "video_id": "paY0JgXqfBQ",
+  "dauer_s": 3758,
+  "datei": "vortraege/038-dreaming-of-him.md",
+  "rohdaten": "rohdaten/038-dreaming-of-him.json",
+  "sammeldatei": "lesen/031-038.md"
  }
 ]
